@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F4F7F6"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:id="@+id/tv_info_display"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="État du système : Prêt"
+        android:textColor="#34495E"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:paddingBottom="14dp"
+        android:fontFamily="sans-serif-medium"/>
+
+    <ProgressBar
+        android:id="@+id/pb_work_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="100"
+        android:progress="0"
+        android:visibility="invisible"
+        android:progressTint="#16A085"/>
+
+    <ImageView
+        android:id="@+id/iv_display_frame"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="20dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="aperçu du contenu"
+        android:elevation="2dp"
+        android:background="@android:color/white"
+        android:padding="5dp"/>
+
+    <Button
+        android:id="@+id/bt_load_via_thread"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Charger via Thread"
+        android:layout_marginTop="28dp"
+        android:backgroundTint="#2980B9"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"/>
+
+    <Button
+        android:id="@+id/bt_run_async_compute"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Exécuter Calcul (Async)"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#E67E22"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"/>
+
+    <Button
+        android:id="@+id/bt_ui_check"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vérifier Réactivité"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#7F8C8D"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"/>
+
+</LinearLayout>
